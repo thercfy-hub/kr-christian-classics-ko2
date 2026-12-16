@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00001",
@@ -73,9 +73,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1편",
+      "n": "시편 1편",
       "title": "Psalm 1",
-      "titleKo": "시편 1편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00009",
@@ -360,9 +360,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2편",
+      "n": "시편 2편",
       "title": "Psalm 2",
-      "titleKo": "시편 2편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00047",
@@ -848,9 +848,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3편",
+      "n": "시편 3편",
       "title": "Psalm 3",
-      "titleKo": "시편 3편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00112",
@@ -1181,9 +1181,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4편",
+      "n": "시편 4편",
       "title": "Psalm 4",
-      "titleKo": "시편 4편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00156",
@@ -1584,9 +1584,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5편",
+      "n": "시편 5편",
       "title": "Psalm 5",
-      "titleKo": "시편 5편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00210",
@@ -2128,9 +2128,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6편",
+      "n": "시편 6편",
       "title": "Psalm 6",
-      "titleKo": "시편 6편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00283",
@@ -2430,9 +2430,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7편",
+      "n": "시편 7편",
       "title": "Psalm 7",
-      "titleKo": "시편 7편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00322",
@@ -3096,9 +3096,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8편",
+      "n": "시편 8편",
       "title": "Psalm 8",
-      "titleKo": "시편 8편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00411",
@@ -3473,9 +3473,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9편",
+      "n": "시편 9편",
       "title": "Psalm 9",
-      "titleKo": "시편 9편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00461",
@@ -4278,9 +4278,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10편",
+      "n": "시편 10편",
       "title": "Psalm 10",
-      "titleKo": "시편 10편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00569",
@@ -5009,9 +5009,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11편",
+      "n": "시편 11편",
       "title": "Psalm 11",
-      "titleKo": "시편 11편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00667",
@@ -5291,9 +5291,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12편",
+      "n": "시편 12편",
       "title": "Psalm 12",
-      "titleKo": "시편 12편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00704",
@@ -5666,9 +5666,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13편",
+      "n": "시편 13편",
       "title": "Psalm 13",
-      "titleKo": "시편 13편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00754",
@@ -5904,9 +5904,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14편",
+      "n": "시편 14편",
       "title": "Psalm 14",
-      "titleKo": "시편 14편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00785",
@@ -6242,9 +6242,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15편",
+      "n": "시편 15편",
       "title": "Psalm 15",
-      "titleKo": "시편 15편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00830",
@@ -6464,9 +6464,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16편",
+      "n": "시편 16편",
       "title": "Psalm 16",
-      "titleKo": "시편 16편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00859",
@@ -6936,9 +6936,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17편",
+      "n": "시편 17편",
       "title": "Psalm 17",
-      "titleKo": "시편 17편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p00922",
@@ -7668,9 +7668,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18편",
+      "n": "시편 18편",
       "title": "Psalm 18",
-      "titleKo": "시편 18편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01021",
@@ -9695,9 +9695,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19편",
+      "n": "시편 19편",
       "title": "Psalm 19",
-      "titleKo": "시편 19편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01295",
@@ -10138,9 +10138,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20편",
+      "n": "시편 20편",
       "title": "Psalm 20",
-      "titleKo": "시편 20편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01353",
@@ -10480,9 +10480,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21편",
+      "n": "시편 21편",
       "title": "Psalm 21",
-      "titleKo": "시편 21편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01398",
@@ -10956,9 +10956,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22편",
+      "n": "시편 22편",
       "title": "Psalm 22",
-      "titleKo": "시편 22편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01461",
@@ -11699,9 +11699,9 @@
     },
     {
       "key": "ch23",
-      "n": "제23편",
+      "n": "시편 23편",
       "title": "Psalm 23",
-      "titleKo": "시편 23편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01557",
@@ -11986,9 +11986,9 @@
     },
     {
       "key": "ch24",
-      "n": "제24편",
+      "n": "시편 24편",
       "title": "Psalm 24",
-      "titleKo": "시편 24편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01595",
@@ -12393,9 +12393,9 @@
     },
     {
       "key": "ch25",
-      "n": "제25편",
+      "n": "시편 25편",
       "title": "Psalm 25",
-      "titleKo": "시편 25편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01649",
@@ -13202,9 +13202,9 @@
     },
     {
       "key": "ch26",
-      "n": "제26편",
+      "n": "시편 26편",
       "title": "Psalm 26",
-      "titleKo": "시편 26편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01757",
@@ -13676,9 +13676,9 @@
     },
     {
       "key": "ch27",
-      "n": "제27편",
+      "n": "시편 27편",
       "title": "Psalm 27",
-      "titleKo": "시편 27편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01820",
@@ -14301,9 +14301,9 @@
     },
     {
       "key": "ch28",
-      "n": "제28편",
+      "n": "시편 28편",
       "title": "Psalm 28",
-      "titleKo": "시편 28편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01904",
@@ -14713,9 +14713,9 @@
     },
     {
       "key": "ch29",
-      "n": "제29편",
+      "n": "시편 29편",
       "title": "Psalm 29",
-      "titleKo": "시편 29편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p01959",
@@ -15192,9 +15192,9 @@
     },
     {
       "key": "ch30",
-      "n": "제30편",
+      "n": "시편 30편",
       "title": "Psalm 30",
-      "titleKo": "시편 30편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02023",
@@ -15659,9 +15659,9 @@
     },
     {
       "key": "ch31",
-      "n": "제31편",
+      "n": "시편 31편",
       "title": "Psalm 31",
-      "titleKo": "시편 31편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02085",
@@ -16549,9 +16549,9 @@
     },
     {
       "key": "ch32",
-      "n": "제32편",
+      "n": "시편 32편",
       "title": "Psalm 32",
-      "titleKo": "시편 32편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02204",
@@ -17049,9 +17049,9 @@
     },
     {
       "key": "ch33",
-      "n": "제33편",
+      "n": "시편 33편",
       "title": "Psalm 33",
-      "titleKo": "시편 33편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02271",
@@ -17879,9 +17879,9 @@
     },
     {
       "key": "ch34",
-      "n": "제34편",
+      "n": "시편 34편",
       "title": "Psalm 34",
-      "titleKo": "시편 34편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02382",
@@ -18611,9 +18611,9 @@
     },
     {
       "key": "ch35",
-      "n": "제35편",
+      "n": "시편 35편",
       "title": "Psalm 35",
-      "titleKo": "시편 35편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02479",
@@ -19614,9 +19614,9 @@
     },
     {
       "key": "ch36",
-      "n": "제36편",
+      "n": "시편 36편",
       "title": "Psalm 36",
-      "titleKo": "시편 36편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02613",
@@ -20095,9 +20095,9 @@
     },
     {
       "key": "ch37",
-      "n": "제37편",
+      "n": "시편 37편",
       "title": "Psalm 37",
-      "titleKo": "시편 37편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02677",
@@ -21143,9 +21143,9 @@
     },
     {
       "key": "ch38",
-      "n": "제38편",
+      "n": "시편 38편",
       "title": "Psalm 38",
-      "titleKo": "시편 38편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02814",
@@ -21987,9 +21987,9 @@
     },
     {
       "key": "ch39",
-      "n": "제39편",
+      "n": "시편 39편",
       "title": "Psalm 39",
-      "titleKo": "시편 39편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p02927",
@@ -22554,9 +22554,9 @@
     },
     {
       "key": "ch40",
-      "n": "제40편",
+      "n": "시편 40편",
       "title": "Psalm 40",
-      "titleKo": "시편 40편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03003",
@@ -23304,9 +23304,9 @@
     },
     {
       "key": "ch41",
-      "n": "제41편",
+      "n": "시편 41편",
       "title": "Psalm 41",
-      "titleKo": "시편 41편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03104",
@@ -23864,9 +23864,9 @@
     },
     {
       "key": "ch42",
-      "n": "제42편",
+      "n": "시편 42편",
       "title": "Psalm 42",
-      "titleKo": "시편 42편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03179",
@@ -24378,9 +24378,9 @@
     },
     {
       "key": "ch43",
-      "n": "제43편",
+      "n": "시편 43편",
       "title": "Psalm 43",
-      "titleKo": "시편 43편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03248",
@@ -24579,9 +24579,9 @@
     },
     {
       "key": "ch44",
-      "n": "제44편",
+      "n": "시편 44편",
       "title": "Psalm 44",
-      "titleKo": "시편 44편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03274",
@@ -25466,9 +25466,9 @@
     },
     {
       "key": "ch45",
-      "n": "제45편",
+      "n": "시편 45편",
       "title": "Psalm 45",
-      "titleKo": "시편 45편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03392",
@@ -26132,9 +26132,9 @@
     },
     {
       "key": "ch46",
-      "n": "제46편",
+      "n": "시편 46편",
       "title": "Psalm 46",
-      "titleKo": "시편 46편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03481",
@@ -26569,9 +26569,9 @@
     },
     {
       "key": "ch47",
-      "n": "제47편",
+      "n": "시편 47편",
       "title": "Psalm 47",
-      "titleKo": "시편 47편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03539",
@@ -26911,9 +26911,9 @@
     },
     {
       "key": "ch48",
-      "n": "제48편",
+      "n": "시편 48편",
       "title": "Psalm 48",
-      "titleKo": "시편 48편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03584",
@@ -27410,9 +27410,9 @@
     },
     {
       "key": "ch49",
-      "n": "제49편",
+      "n": "시편 49편",
       "title": "Psalm 49",
-      "titleKo": "시편 49편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03650",
@@ -27984,9 +27984,9 @@
     },
     {
       "key": "ch50",
-      "n": "제50편",
+      "n": "시편 50편",
       "title": "Psalm 50",
-      "titleKo": "시편 50편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03725",
@@ -28613,9 +28613,9 @@
     },
     {
       "key": "ch51",
-      "n": "제51편",
+      "n": "시편 51편",
       "title": "Psalm 51",
-      "titleKo": "시편 51편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03807",
@@ -29129,9 +29129,9 @@
     },
     {
       "key": "ch52",
-      "n": "제52편",
+      "n": "시편 52편",
       "title": "Psalm 52",
-      "titleKo": "시편 52편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03874",
@@ -29527,9 +29527,9 @@
     },
     {
       "key": "ch53",
-      "n": "제53편",
+      "n": "시편 53편",
       "title": "Psalm 53",
-      "titleKo": "시편 53편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03927",
@@ -29702,9 +29702,9 @@
     },
     {
       "key": "ch54",
-      "n": "제54편",
+      "n": "시편 54편",
       "title": "Psalm 54",
-      "titleKo": "시편 54편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03949",
@@ -29914,9 +29914,9 @@
     },
     {
       "key": "ch55",
-      "n": "제55편",
+      "n": "시편 55편",
       "title": "Psalm 55",
-      "titleKo": "시편 55편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p03976",
@@ -30557,9 +30557,9 @@
     },
     {
       "key": "ch56",
-      "n": "제56편",
+      "n": "시편 56편",
       "title": "Psalm 56",
-      "titleKo": "시편 56편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04060",
@@ -31096,9 +31096,9 @@
     },
     {
       "key": "ch57",
-      "n": "제57편",
+      "n": "시편 57편",
       "title": "Psalm 57",
-      "titleKo": "시편 57편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04132",
@@ -31729,9 +31729,9 @@
     },
     {
       "key": "ch58",
-      "n": "제58편",
+      "n": "시편 58편",
       "title": "Psalm 58",
-      "titleKo": "시편 58편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04218",
@@ -32201,9 +32201,9 @@
     },
     {
       "key": "ch59",
-      "n": "제59편",
+      "n": "시편 59편",
       "title": "Psalm 59",
-      "titleKo": "시편 59편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04281",
@@ -32986,9 +32986,9 @@
     },
     {
       "key": "ch60",
-      "n": "제60편",
+      "n": "시편 60편",
       "title": "Psalm 60",
-      "titleKo": "시편 60편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04387",
@@ -33649,9 +33649,9 @@
     },
     {
       "key": "ch61",
-      "n": "제61편",
+      "n": "시편 61편",
       "title": "Psalm 61",
-      "titleKo": "시편 61편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04477",
@@ -33891,9 +33891,9 @@
     },
     {
       "key": "ch62",
-      "n": "제62편",
+      "n": "시편 62편",
       "title": "Psalm 62",
-      "titleKo": "시편 62편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04508",
@@ -34239,9 +34239,9 @@
     },
     {
       "key": "ch63",
-      "n": "제63편",
+      "n": "시편 63편",
       "title": "Psalm 63",
-      "titleKo": "시편 63편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04553",
@@ -34725,9 +34725,9 @@
     },
     {
       "key": "ch64",
-      "n": "제64편",
+      "n": "시편 64편",
       "title": "Psalm 64",
-      "titleKo": "시편 64편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04618",
@@ -35167,9 +35167,9 @@
     },
     {
       "key": "ch65",
-      "n": "제65편",
+      "n": "시편 65편",
       "title": "Psalm 65",
-      "titleKo": "시편 65편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04677",
@@ -35825,9 +35825,9 @@
     },
     {
       "key": "ch66",
-      "n": "제66편",
+      "n": "시편 66편",
       "title": "Psalm 66",
-      "titleKo": "시편 66편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04766",
@@ -36728,9 +36728,9 @@
     },
     {
       "key": "ch67",
-      "n": "제67편",
+      "n": "시편 67편",
       "title": "Psalm 67",
-      "titleKo": "시편 67편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04888",
@@ -37080,9 +37080,9 @@
     },
     {
       "key": "ch68",
-      "n": "제68편",
+      "n": "시편 68편",
       "title": "Psalm 68",
-      "titleKo": "시편 68편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p04935",
@@ -38685,9 +38685,9 @@
     },
     {
       "key": "ch69",
-      "n": "제69편",
+      "n": "시편 69편",
       "title": "Psalm 69",
-      "titleKo": "시편 69편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05153",
@@ -40222,9 +40222,9 @@
     },
     {
       "key": "ch70",
-      "n": "제70편",
+      "n": "시편 70편",
       "title": "Psalm 70",
-      "titleKo": "시편 70편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05361",
@@ -40444,9 +40444,9 @@
     },
     {
       "key": "ch71",
-      "n": "제71편",
+      "n": "시편 71편",
       "title": "Psalm 71",
-      "titleKo": "시편 71편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05390",
@@ -41124,9 +41124,9 @@
     },
     {
       "key": "ch72",
-      "n": "제72편",
+      "n": "시편 72편",
       "title": "Psalm 72",
-      "titleKo": "시편 72편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05479",
@@ -41719,9 +41719,9 @@
     },
     {
       "key": "ch73",
-      "n": "제73편",
+      "n": "시편 73편",
       "title": "Psalm 73",
-      "titleKo": "시편 73편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05557",
@@ -42659,9 +42659,9 @@
     },
     {
       "key": "ch74",
-      "n": "제74편",
+      "n": "시편 74편",
       "title": "Psalm 74",
-      "titleKo": "시편 74편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05682",
@@ -43659,9 +43659,9 @@
     },
     {
       "key": "ch75",
-      "n": "제75편",
+      "n": "시편 75편",
       "title": "Psalm 75",
-      "titleKo": "시편 75편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05817",
@@ -44199,9 +44199,9 @@
     },
     {
       "key": "ch76",
-      "n": "제76편",
+      "n": "시편 76편",
       "title": "Psalm 76",
-      "titleKo": "시편 76편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05890",
@@ -44848,9 +44848,9 @@
     },
     {
       "key": "ch77",
-      "n": "제77편",
+      "n": "시편 77편",
       "title": "Psalm 77",
-      "titleKo": "시편 77편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-psalms-p05978",

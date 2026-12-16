@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-galatians-p00001",
@@ -24,9 +24,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "갈라디아서 1장",
       "title": "Galatians 1",
-      "titleKo": "갈라디아서 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-galatians-p00002",
@@ -928,9 +928,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "갈라디아서 2장",
       "title": "Galatians 2",
-      "titleKo": "갈라디아서 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-galatians-p00123",
@@ -1910,9 +1910,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "갈라디아서 3장",
       "title": "Galatians 3",
-      "titleKo": "갈라디아서 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-galatians-p00256",
@@ -3328,9 +3328,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "갈라디아서 4장",
       "title": "Galatians 4",
-      "titleKo": "갈라디아서 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-galatians-p00449",
@@ -4141,9 +4141,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "갈라디아서 5장",
       "title": "Galatians 5",
-      "titleKo": "갈라디아서 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-galatians-p00555",
@@ -4762,9 +4762,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
+      "n": "갈라디아서 6장",
       "title": "Galatians 6",
-      "titleKo": "갈라디아서 6장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-galatians-p00635",

@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00001",
@@ -31,9 +31,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "창세기 1장",
       "title": "Genesis 1",
-      "titleKo": "창세기 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00003",
@@ -278,9 +278,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "창세기 2장",
       "title": "Genesis 2",
-      "titleKo": "창세기 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00031",
@@ -521,9 +521,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "창세기 3장",
       "title": "Genesis 3",
-      "titleKo": "창세기 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00059",
@@ -805,9 +805,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "창세기 4장",
       "title": "Genesis 4",
-      "titleKo": "창세기 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00092",
@@ -1020,9 +1020,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "창세기 5장",
       "title": "Genesis 5",
-      "titleKo": "창세기 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00116",
@@ -1106,9 +1106,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
+      "n": "창세기 6장",
       "title": "Genesis 6",
-      "titleKo": "창세기 6장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00125",
@@ -1292,9 +1292,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7장",
+      "n": "창세기 7장",
       "title": "Genesis 7",
-      "titleKo": "창세기 7장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00146",
@@ -1391,9 +1391,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8장",
+      "n": "창세기 8장",
       "title": "Genesis 8",
-      "titleKo": "창세기 8장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00156",
@@ -1591,9 +1591,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9장",
+      "n": "창세기 9장",
       "title": "Genesis 9",
-      "titleKo": "창세기 9장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00179",
@@ -1749,9 +1749,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10장",
+      "n": "창세기 10장",
       "title": "Genesis 10",
-      "titleKo": "창세기 10장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00196",
@@ -1880,9 +1880,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11장",
+      "n": "창세기 11장",
       "title": "Genesis 11",
-      "titleKo": "창세기 11장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00210",
@@ -1991,9 +1991,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12장",
+      "n": "창세기 12장",
       "title": "Genesis 12",
-      "titleKo": "창세기 12장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00222",
@@ -2120,9 +2120,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13장",
+      "n": "창세기 13장",
       "title": "Genesis 13",
-      "titleKo": "창세기 13장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00236",
@@ -2226,9 +2226,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14장",
+      "n": "창세기 14장",
       "title": "Genesis 14",
-      "titleKo": "창세기 14장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00247",
@@ -2316,9 +2316,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15장",
+      "n": "창세기 15장",
       "title": "Genesis 15",
-      "titleKo": "창세기 15장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00256",
@@ -2393,9 +2393,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16장",
+      "n": "창세기 16장",
       "title": "Genesis 16",
-      "titleKo": "창세기 16장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00264",
@@ -2488,9 +2488,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17장",
+      "n": "창세기 17장",
       "title": "Genesis 17",
-      "titleKo": "창세기 17장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00274",
@@ -2617,9 +2617,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18장",
+      "n": "창세기 18장",
       "title": "Genesis 18",
-      "titleKo": "창세기 18장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00288",
@@ -2816,9 +2816,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19장",
+      "n": "창세기 19장",
       "title": "Genesis 19",
-      "titleKo": "창세기 19장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00310",
@@ -2965,9 +2965,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20장",
+      "n": "창세기 20장",
       "title": "Genesis 20",
-      "titleKo": "창세기 20장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00326",
@@ -3044,9 +3044,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21장",
+      "n": "창세기 21장",
       "title": "Genesis 21",
-      "titleKo": "창세기 21장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00334",
@@ -3236,9 +3236,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22장",
+      "n": "창세기 22장",
       "title": "Genesis 22",
-      "titleKo": "창세기 22장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00355",
@@ -3324,9 +3324,9 @@
     },
     {
       "key": "ch23",
-      "n": "제23장",
+      "n": "창세기 23장",
       "title": "Genesis 23",
-      "titleKo": "창세기 23장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00364",
@@ -3439,9 +3439,9 @@
     },
     {
       "key": "ch24",
-      "n": "제24장",
+      "n": "창세기 24장",
       "title": "Genesis 24",
-      "titleKo": "창세기 24장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00376",
@@ -3617,9 +3617,9 @@
     },
     {
       "key": "ch25",
-      "n": "제25장",
+      "n": "창세기 25장",
       "title": "Genesis 25",
-      "titleKo": "창세기 25장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00395",
@@ -3770,9 +3770,9 @@
     },
     {
       "key": "ch26",
-      "n": "제26장",
+      "n": "창세기 26장",
       "title": "Genesis 26",
-      "titleKo": "창세기 26장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00411",
@@ -3851,9 +3851,9 @@
     },
     {
       "key": "ch27",
-      "n": "제27장",
+      "n": "창세기 27장",
       "title": "Genesis 27",
-      "titleKo": "창세기 27장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00419",
@@ -4034,9 +4034,9 @@
     },
     {
       "key": "ch28",
-      "n": "제28장",
+      "n": "창세기 28장",
       "title": "Genesis 28",
-      "titleKo": "창세기 28장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00439",
@@ -4149,9 +4149,9 @@
     },
     {
       "key": "ch29",
-      "n": "제29장",
+      "n": "창세기 29장",
       "title": "Genesis 29",
-      "titleKo": "창세기 29장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00451",
@@ -4316,9 +4316,9 @@
     },
     {
       "key": "ch30",
-      "n": "제30장",
+      "n": "창세기 30장",
       "title": "Genesis 30",
-      "titleKo": "창세기 30장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00469",
@@ -4449,9 +4449,9 @@
     },
     {
       "key": "ch31",
-      "n": "제31장",
+      "n": "창세기 31장",
       "title": "Genesis 31",
-      "titleKo": "창세기 31장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00483",
@@ -4647,9 +4647,9 @@
     },
     {
       "key": "ch32",
-      "n": "제32장",
+      "n": "창세기 32장",
       "title": "Genesis 32",
-      "titleKo": "창세기 32장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00504",
@@ -4848,9 +4848,9 @@
     },
     {
       "key": "ch33",
-      "n": "제33장",
+      "n": "창세기 33장",
       "title": "Genesis 33",
-      "titleKo": "창세기 33장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00526",
@@ -4974,9 +4974,9 @@
     },
     {
       "key": "ch34",
-      "n": "제34장",
+      "n": "창세기 34장",
       "title": "Genesis 34",
-      "titleKo": "창세기 34장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00539",
@@ -5082,9 +5082,9 @@
     },
     {
       "key": "ch35",
-      "n": "제35장",
+      "n": "창세기 35장",
       "title": "Genesis 35",
-      "titleKo": "창세기 35장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00550",
@@ -5272,9 +5272,9 @@
     },
     {
       "key": "ch36",
-      "n": "제36장",
+      "n": "창세기 36장",
       "title": "Genesis 36",
-      "titleKo": "창세기 36장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00571",
@@ -5378,9 +5378,9 @@
     },
     {
       "key": "ch37",
-      "n": "제37장",
+      "n": "창세기 37장",
       "title": "Genesis 37",
-      "titleKo": "창세기 37장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00582",
@@ -5607,9 +5607,9 @@
     },
     {
       "key": "ch38",
-      "n": "제38장",
+      "n": "창세기 38장",
       "title": "Genesis 38",
-      "titleKo": "창세기 38장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00608",
@@ -5686,9 +5686,9 @@
     },
     {
       "key": "ch39",
-      "n": "제39장",
+      "n": "창세기 39장",
       "title": "Genesis 39",
-      "titleKo": "창세기 39장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00616",
@@ -5827,9 +5827,9 @@
     },
     {
       "key": "ch40",
-      "n": "제40장",
+      "n": "창세기 40장",
       "title": "Genesis 40",
-      "titleKo": "창세기 40장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00632",
@@ -5974,9 +5974,9 @@
     },
     {
       "key": "ch41",
-      "n": "제41장",
+      "n": "창세기 41장",
       "title": "Genesis 41",
-      "titleKo": "창세기 41장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00648",
@@ -6314,9 +6314,9 @@
     },
     {
       "key": "ch42",
-      "n": "제42장",
+      "n": "창세기 42장",
       "title": "Genesis 42",
-      "titleKo": "창세기 42장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00687",
@@ -6477,9 +6477,9 @@
     },
     {
       "key": "ch43",
-      "n": "제43장",
+      "n": "창세기 43장",
       "title": "Genesis 43",
-      "titleKo": "창세기 43장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00705",
@@ -6645,9 +6645,9 @@
     },
     {
       "key": "ch44",
-      "n": "제44장",
+      "n": "창세기 44장",
       "title": "Genesis 44",
-      "titleKo": "창세기 44장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00724",
@@ -6726,9 +6726,9 @@
     },
     {
       "key": "ch45",
-      "n": "제45장",
+      "n": "창세기 45장",
       "title": "Genesis 45",
-      "titleKo": "창세기 45장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00732",
@@ -6848,9 +6848,9 @@
     },
     {
       "key": "ch46",
-      "n": "제46장",
+      "n": "창세기 46장",
       "title": "Genesis 46",
-      "titleKo": "창세기 46장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00745",
@@ -7011,9 +7011,9 @@
     },
     {
       "key": "ch47",
-      "n": "제47장",
+      "n": "창세기 47장",
       "title": "Genesis 47",
-      "titleKo": "창세기 47장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00763",
@@ -7155,9 +7155,9 @@
     },
     {
       "key": "ch48",
-      "n": "제48장",
+      "n": "창세기 48장",
       "title": "Genesis 48",
-      "titleKo": "창세기 48장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00778",
@@ -7268,9 +7268,9 @@
     },
     {
       "key": "ch49",
-      "n": "제49장",
+      "n": "창세기 49장",
       "title": "Genesis 49",
-      "titleKo": "창세기 49장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00790",
@@ -7473,9 +7473,9 @@
     },
     {
       "key": "ch50",
-      "n": "제50장",
+      "n": "창세기 50장",
       "title": "Genesis 50",
-      "titleKo": "창세기 50장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-genesis-p00812",

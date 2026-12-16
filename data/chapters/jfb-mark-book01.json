@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00001",
@@ -59,9 +59,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "마가복음 1장",
       "title": "Mark 1",
-      "titleKo": "마가복음 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00007",
@@ -500,9 +500,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "마가복음 2장",
       "title": "Mark 2",
-      "titleKo": "마가복음 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00061",
@@ -779,9 +779,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "마가복음 3장",
       "title": "Mark 3",
-      "titleKo": "마가복음 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00095",
@@ -852,9 +852,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "마가복음 4장",
       "title": "Mark 4",
-      "titleKo": "마가복음 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00103",
@@ -1446,9 +1446,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "마가복음 5장",
       "title": "Mark 5",
-      "titleKo": "마가복음 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00176",
@@ -2185,9 +2185,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
+      "n": "마가복음 6장",
       "title": "Mark 6",
-      "titleKo": "마가복음 6장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00268",
@@ -3112,9 +3112,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7장",
+      "n": "마가복음 7장",
       "title": "Mark 7",
-      "titleKo": "마가복음 7장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00386",
@@ -3496,9 +3496,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8장",
+      "n": "마가복음 8장",
       "title": "Mark 8",
-      "titleKo": "마가복음 8장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00435",
@@ -3854,9 +3854,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9장",
+      "n": "마가복음 9장",
       "title": "Mark 9",
-      "titleKo": "마가복음 9장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00478",
@@ -4404,9 +4404,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10장",
+      "n": "마가복음 10장",
       "title": "Mark 10",
-      "titleKo": "마가복음 10장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00545",
@@ -4759,9 +4759,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11장",
+      "n": "마가복음 11장",
       "title": "Mark 11",
-      "titleKo": "마가복음 11장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00589",
@@ -4990,9 +4990,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12장",
+      "n": "마가복음 12장",
       "title": "Mark 12",
-      "titleKo": "마가복음 12장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00617",
@@ -5559,9 +5559,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13장",
+      "n": "마가복음 13장",
       "title": "Mark 13",
-      "titleKo": "마가복음 13장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00689",
@@ -6139,9 +6139,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14장",
+      "n": "마가복음 14장",
       "title": "Mark 14",
-      "titleKo": "마가복음 14장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00760",
@@ -7118,9 +7118,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15장",
+      "n": "마가복음 15장",
       "title": "Mark 15",
-      "titleKo": "마가복음 15장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00888",
@@ -7175,9 +7175,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16장",
+      "n": "마가복음 16장",
       "title": "Mark 16",
-      "titleKo": "마가복음 16장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-mark-p00894",

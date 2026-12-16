@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-lamentations-p00001",
@@ -73,9 +73,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "애가 1장",
       "title": "Lamentations 1",
-      "titleKo": "애가 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-lamentations-p00009",
@@ -602,9 +602,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "애가 2장",
       "title": "Lamentations 2",
-      "titleKo": "애가 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-lamentations-p00077",
@@ -1131,9 +1131,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "애가 3장",
       "title": "Lamentations 3",
-      "titleKo": "애가 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-lamentations-p00145",
@@ -2672,9 +2672,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "애가 4장",
       "title": "Lamentations 4",
-      "titleKo": "애가 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-lamentations-p00345",
@@ -3796,9 +3796,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "애가 5장",
       "title": "Lamentations 5",
-      "titleKo": "애가 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-lamentations-p00498",

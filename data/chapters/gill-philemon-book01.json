@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-philemon-p00001",
@@ -38,9 +38,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "빌레몬서 1장",
       "title": "Philemon 1",
-      "titleKo": "빌레몬서 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-philemon-p00004",

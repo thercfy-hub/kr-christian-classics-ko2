@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-obadiah-p00001",
@@ -45,9 +45,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "오바댜 1장",
       "title": "Obadiah 1",
-      "titleKo": "오바댜 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-obadiah-p00005",

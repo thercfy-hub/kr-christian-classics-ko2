@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00001",
@@ -52,9 +52,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "예레미야 1장",
       "title": "Jeremiah 1",
-      "titleKo": "예레미야 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00006",
@@ -358,9 +358,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "예레미야 2장",
       "title": "Jeremiah 2",
-      "titleKo": "예레미야 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00043",
@@ -1253,9 +1253,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "예레미야 3장",
       "title": "Jeremiah 3",
-      "titleKo": "예레미야 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00159",
@@ -1762,9 +1762,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "예레미야 4장",
       "title": "Jeremiah 4",
-      "titleKo": "예레미야 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00223",
@@ -2304,9 +2304,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "예레미야 5장",
       "title": "Jeremiah 5",
-      "titleKo": "예레미야 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00290",
@@ -2837,9 +2837,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
+      "n": "예레미야 6장",
       "title": "Jeremiah 6",
-      "titleKo": "예레미야 6장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00356",
@@ -3396,9 +3396,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7장",
+      "n": "예레미야 7장",
       "title": "Jeremiah 7",
-      "titleKo": "예레미야 7장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00426",
@@ -3907,9 +3907,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8장",
+      "n": "예레미야 8장",
       "title": "Jeremiah 8",
-      "titleKo": "예레미야 8장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00488",
@@ -4331,9 +4331,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9장",
+      "n": "예레미야 9장",
       "title": "Jeremiah 9",
-      "titleKo": "예레미야 9장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00541",
@@ -4814,9 +4814,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10장",
+      "n": "예레미야 10장",
       "title": "Jeremiah 10",
-      "titleKo": "예레미야 10장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00601",
@@ -5298,9 +5298,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11장",
+      "n": "예레미야 11장",
       "title": "Jeremiah 11",
-      "titleKo": "예레미야 11장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00662",
@@ -5687,9 +5687,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12장",
+      "n": "예레미야 12장",
       "title": "Jeremiah 12",
-      "titleKo": "예레미야 12장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00710",
@@ -6040,9 +6040,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13장",
+      "n": "예레미야 13장",
       "title": "Jeremiah 13",
-      "titleKo": "예레미야 13장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00754",
@@ -6452,9 +6452,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14장",
+      "n": "예레미야 14장",
       "title": "Jeremiah 14",
-      "titleKo": "예레미야 14장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00805",
@@ -6848,9 +6848,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15장",
+      "n": "예레미야 15장",
       "title": "Jeremiah 15",
-      "titleKo": "예레미야 15장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00854",
@@ -7270,9 +7270,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16장",
+      "n": "예레미야 16장",
       "title": "Jeremiah 16",
-      "titleKo": "예레미야 16장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00907",
@@ -7557,9 +7557,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17장",
+      "n": "예레미야 17장",
       "title": "Jeremiah 17",
-      "titleKo": "예레미야 17장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p00941",
@@ -8040,9 +8040,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18장",
+      "n": "예레미야 18장",
       "title": "Jeremiah 18",
-      "titleKo": "예레미야 18장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01001",
@@ -8397,9 +8397,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19장",
+      "n": "예레미야 19장",
       "title": "Jeremiah 19",
-      "titleKo": "예레미야 19장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01045",
@@ -8655,9 +8655,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20장",
+      "n": "예레미야 20장",
       "title": "Jeremiah 20",
-      "titleKo": "예레미야 20장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01076",
@@ -8945,9 +8945,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21장",
+      "n": "예레미야 21장",
       "title": "Jeremiah 21",
-      "titleKo": "예레미야 21장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01111",
@@ -9160,9 +9160,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22장",
+      "n": "예레미야 22장",
       "title": "Jeremiah 22",
-      "titleKo": "예레미야 22장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01137",
@@ -9624,9 +9624,9 @@
     },
     {
       "key": "ch23",
-      "n": "제23장",
+      "n": "예레미야 23장",
       "title": "Jeremiah 23",
-      "titleKo": "예레미야 23장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01194",
@@ -10204,9 +10204,9 @@
     },
     {
       "key": "ch24",
-      "n": "제24장",
+      "n": "예레미야 24장",
       "title": "Jeremiah 24",
-      "titleKo": "예레미야 24장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01265",
@@ -10320,9 +10320,9 @@
     },
     {
       "key": "ch25",
-      "n": "제25장",
+      "n": "예레미야 25장",
       "title": "Jeremiah 25",
-      "titleKo": "예레미야 25장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01278",
@@ -10815,9 +10815,9 @@
     },
     {
       "key": "ch26",
-      "n": "제26장",
+      "n": "예레미야 26장",
       "title": "Jeremiah 26",
-      "titleKo": "예레미야 26장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01338",
@@ -11128,9 +11128,9 @@
     },
     {
       "key": "ch27",
-      "n": "제27장",
+      "n": "예레미야 27장",
       "title": "Jeremiah 27",
-      "titleKo": "예레미야 27장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01376",
@@ -11350,9 +11350,9 @@
     },
     {
       "key": "ch28",
-      "n": "제28장",
+      "n": "예레미야 28장",
       "title": "Jeremiah 28",
-      "titleKo": "예레미야 28장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01401",
@@ -11522,9 +11522,9 @@
     },
     {
       "key": "ch29",
-      "n": "제29장",
+      "n": "예레미야 29장",
       "title": "Jeremiah 29",
-      "titleKo": "예레미야 29장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01420",
@@ -11916,9 +11916,9 @@
     },
     {
       "key": "ch30",
-      "n": "제30장",
+      "n": "예레미야 30장",
       "title": "Jeremiah 30",
-      "titleKo": "예레미야 30장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01467",
@@ -12298,9 +12298,9 @@
     },
     {
       "key": "ch31",
-      "n": "제31장",
+      "n": "예레미야 31장",
       "title": "Jeremiah 31",
-      "titleKo": "예레미야 31장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01514",
@@ -13026,9 +13026,9 @@
     },
     {
       "key": "ch32",
-      "n": "제32장",
+      "n": "예레미야 32장",
       "title": "Jeremiah 32",
-      "titleKo": "예레미야 32장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01605",
@@ -13586,9 +13586,9 @@
     },
     {
       "key": "ch33",
-      "n": "제33장",
+      "n": "예레미야 33장",
       "title": "Jeremiah 33",
-      "titleKo": "예레미야 33장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01672",
@@ -13923,9 +13923,9 @@
     },
     {
       "key": "ch34",
-      "n": "제34장",
+      "n": "예레미야 34장",
       "title": "Jeremiah 34",
-      "titleKo": "예레미야 34장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01712",
@@ -14150,9 +14150,9 @@
     },
     {
       "key": "ch35",
-      "n": "제35장",
+      "n": "예레미야 35장",
       "title": "Jeremiah 35",
-      "titleKo": "예레미야 35장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01738",
@@ -14323,9 +14323,9 @@
     },
     {
       "key": "ch36",
-      "n": "제36장",
+      "n": "예레미야 36장",
       "title": "Jeremiah 36",
-      "titleKo": "예레미야 36장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01758",
@@ -14738,9 +14738,9 @@
     },
     {
       "key": "ch37",
-      "n": "제37장",
+      "n": "예레미야 37장",
       "title": "Jeremiah 37",
-      "titleKo": "예레미야 37장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01808",
@@ -14983,9 +14983,9 @@
     },
     {
       "key": "ch38",
-      "n": "제38장",
+      "n": "예레미야 38장",
       "title": "Jeremiah 38",
-      "titleKo": "예레미야 38장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01836",
@@ -15297,9 +15297,9 @@
     },
     {
       "key": "ch39",
-      "n": "제39장",
+      "n": "예레미야 39장",
       "title": "Jeremiah 39",
-      "titleKo": "예레미야 39장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01873",
@@ -15557,9 +15557,9 @@
     },
     {
       "key": "ch40",
-      "n": "제40장",
+      "n": "예레미야 40장",
       "title": "Jeremiah 40",
-      "titleKo": "예레미야 40장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01904",
@@ -15778,9 +15778,9 @@
     },
     {
       "key": "ch41",
-      "n": "제41장",
+      "n": "예레미야 41장",
       "title": "Jeremiah 41",
-      "titleKo": "예레미야 41장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01930",
@@ -16026,9 +16026,9 @@
     },
     {
       "key": "ch42",
-      "n": "제42장",
+      "n": "예레미야 42장",
       "title": "Jeremiah 42",
-      "titleKo": "예레미야 42장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01959",
@@ -16290,9 +16290,9 @@
     },
     {
       "key": "ch43",
-      "n": "제43장",
+      "n": "예레미야 43장",
       "title": "Jeremiah 43",
-      "titleKo": "예레미야 43장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p01990",
@@ -16461,9 +16461,9 @@
     },
     {
       "key": "ch44",
-      "n": "제44장",
+      "n": "예레미야 44장",
       "title": "Jeremiah 44",
-      "titleKo": "예레미야 44장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02010",
@@ -16868,9 +16868,9 @@
     },
     {
       "key": "ch45",
-      "n": "제45장",
+      "n": "예레미야 45장",
       "title": "Jeremiah 45",
-      "titleKo": "예레미야 45장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02060",
@@ -16964,9 +16964,9 @@
     },
     {
       "key": "ch46",
-      "n": "제46장",
+      "n": "예레미야 46장",
       "title": "Jeremiah 46",
-      "titleKo": "예레미야 46장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02071",
@@ -17482,9 +17482,9 @@
     },
     {
       "key": "ch47",
-      "n": "제47장",
+      "n": "예레미야 47장",
       "title": "Jeremiah 47",
-      "titleKo": "예레미야 47장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02136",
@@ -17619,9 +17619,9 @@
     },
     {
       "key": "ch48",
-      "n": "제48장",
+      "n": "예레미야 48장",
       "title": "Jeremiah 48",
-      "titleKo": "예레미야 48장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02152",
@@ -18408,9 +18408,9 @@
     },
     {
       "key": "ch49",
-      "n": "제49장",
+      "n": "예레미야 49장",
       "title": "Jeremiah 49",
-      "titleKo": "예레미야 49장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02250",
@@ -19118,9 +19118,9 @@
     },
     {
       "key": "ch50",
-      "n": "제50장",
+      "n": "예레미야 50장",
       "title": "Jeremiah 50",
-      "titleKo": "예레미야 50장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02339",
@@ -19871,9 +19871,9 @@
     },
     {
       "key": "ch51",
-      "n": "제51장",
+      "n": "예레미야 51장",
       "title": "Jeremiah 51",
-      "titleKo": "예레미야 51장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02433",
@@ -20727,9 +20727,9 @@
     },
     {
       "key": "ch52",
-      "n": "제52장",
+      "n": "예레미야 52장",
       "title": "Jeremiah 52",
-      "titleKo": "예레미야 52장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-jeremiah-p02538",

@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00001",
@@ -206,9 +206,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1편",
+      "n": "시편 1편",
       "title": "Psalm 1",
-      "titleKo": "시편 1편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00028",
@@ -327,9 +327,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2편",
+      "n": "시편 2편",
       "title": "Psalm 2",
-      "titleKo": "시편 2편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00042",
@@ -591,9 +591,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3편",
+      "n": "시편 3편",
       "title": "Psalm 3",
-      "titleKo": "시편 3편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00075",
@@ -737,9 +737,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4편",
+      "n": "시편 4편",
       "title": "Psalm 4",
-      "titleKo": "시편 4편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00092",
@@ -883,9 +883,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5편",
+      "n": "시편 5편",
       "title": "Psalm 5",
-      "titleKo": "시편 5편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00109",
@@ -1121,9 +1121,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6편",
+      "n": "시편 6편",
       "title": "Psalm 6",
-      "titleKo": "시편 6편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00138",
@@ -1276,9 +1276,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7편",
+      "n": "시편 7편",
       "title": "Psalm 7",
-      "titleKo": "시편 7편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00156",
@@ -1471,9 +1471,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8편",
+      "n": "시편 8편",
       "title": "Psalm 8",
-      "titleKo": "시편 8편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00178",
@@ -1606,9 +1606,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9편",
+      "n": "시편 9편",
       "title": "Psalm 9",
-      "titleKo": "시편 9편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00194",
@@ -1801,9 +1801,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10편",
+      "n": "시편 10편",
       "title": "Psalm 10",
-      "titleKo": "시편 10편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00216",
@@ -2001,9 +2001,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11편",
+      "n": "시편 11편",
       "title": "Psalm 11",
-      "titleKo": "시편 11편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00239",
@@ -2103,9 +2103,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12편",
+      "n": "시편 12편",
       "title": "Psalm 12",
-      "titleKo": "시편 12편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00250",
@@ -2198,9 +2198,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13편",
+      "n": "시편 13편",
       "title": "Psalm 13",
-      "titleKo": "시편 13편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00260",
@@ -2275,9 +2275,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14편",
+      "n": "시편 14편",
       "title": "Psalm 14",
-      "titleKo": "시편 14편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00268",
@@ -2366,9 +2366,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15편",
+      "n": "시편 15편",
       "title": "Psalm 15",
-      "titleKo": "시편 15편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00278",
@@ -2499,9 +2499,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16편",
+      "n": "시편 16편",
       "title": "Psalm 16",
-      "titleKo": "시편 16편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00294",
@@ -2740,9 +2740,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17편",
+      "n": "시편 17편",
       "title": "Psalm 17",
-      "titleKo": "시편 17편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00324",
@@ -2917,9 +2917,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18편",
+      "n": "시편 18편",
       "title": "Psalm 18",
-      "titleKo": "시편 18편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00344",
@@ -3398,9 +3398,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19편",
+      "n": "시편 19편",
       "title": "Psalm 19",
-      "titleKo": "시편 19편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00400",
@@ -3493,9 +3493,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20편",
+      "n": "시편 20편",
       "title": "Psalm 20",
-      "titleKo": "시편 20편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00410",
@@ -3655,9 +3655,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21편",
+      "n": "시편 21편",
       "title": "Psalm 21",
-      "titleKo": "시편 21편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00429",
@@ -3844,9 +3844,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22편",
+      "n": "시편 22편",
       "title": "Psalm 22",
-      "titleKo": "시편 22편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00451",
@@ -4125,9 +4125,9 @@
     },
     {
       "key": "ch23",
-      "n": "제23편",
+      "n": "시편 23편",
       "title": "Psalm 23",
-      "titleKo": "시편 23편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00483",
@@ -4244,9 +4244,9 @@
     },
     {
       "key": "ch24",
-      "n": "제24편",
+      "n": "시편 24편",
       "title": "Psalm 24",
-      "titleKo": "시편 24편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00497",
@@ -4362,9 +4362,9 @@
     },
     {
       "key": "ch25",
-      "n": "제25편",
+      "n": "시편 25편",
       "title": "Psalm 25",
-      "titleKo": "시편 25편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00510",
@@ -4582,9 +4582,9 @@
     },
     {
       "key": "ch26",
-      "n": "제26편",
+      "n": "시편 26편",
       "title": "Psalm 26",
-      "titleKo": "시편 26편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00535",
@@ -4711,9 +4711,9 @@
     },
     {
       "key": "ch27",
-      "n": "제27편",
+      "n": "시편 27편",
       "title": "Psalm 27",
-      "titleKo": "시편 27편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00549",
@@ -4909,9 +4909,9 @@
     },
     {
       "key": "ch28",
-      "n": "제28편",
+      "n": "시편 28편",
       "title": "Psalm 28",
-      "titleKo": "시편 28편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00572",
@@ -5064,9 +5064,9 @@
     },
     {
       "key": "ch29",
-      "n": "제29편",
+      "n": "시편 29편",
       "title": "Psalm 29",
-      "titleKo": "시편 29편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00590",
@@ -5184,9 +5184,9 @@
     },
     {
       "key": "ch30",
-      "n": "제30편",
+      "n": "시편 30편",
       "title": "Psalm 30",
-      "titleKo": "시편 30편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00603",
@@ -5320,9 +5320,9 @@
     },
     {
       "key": "ch31",
-      "n": "제31편",
+      "n": "시편 31편",
       "title": "Psalm 31",
-      "titleKo": "시편 31편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00618",
@@ -5547,9 +5547,9 @@
     },
     {
       "key": "ch32",
-      "n": "제32편",
+      "n": "시편 32편",
       "title": "Psalm 32",
-      "titleKo": "시편 32편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00644",
@@ -5727,9 +5727,9 @@
     },
     {
       "key": "ch33",
-      "n": "제33편",
+      "n": "시편 33편",
       "title": "Psalm 33",
-      "titleKo": "시편 33편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00665",
@@ -5913,9 +5913,9 @@
     },
     {
       "key": "ch34",
-      "n": "제34편",
+      "n": "시편 34편",
       "title": "Psalm 34",
-      "titleKo": "시편 34편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00686",
@@ -6142,9 +6142,9 @@
     },
     {
       "key": "ch35",
-      "n": "제35편",
+      "n": "시편 35편",
       "title": "Psalm 35",
-      "titleKo": "시편 35편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00712",
@@ -6449,9 +6449,9 @@
     },
     {
       "key": "ch36",
-      "n": "제36편",
+      "n": "시편 36편",
       "title": "Psalm 36",
-      "titleKo": "시편 36편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00748",
@@ -6578,9 +6578,9 @@
     },
     {
       "key": "ch37",
-      "n": "제37편",
+      "n": "시편 37편",
       "title": "Psalm 37",
-      "titleKo": "시편 37편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00762",
@@ -6920,9 +6920,9 @@
     },
     {
       "key": "ch38",
-      "n": "제38편",
+      "n": "시편 38편",
       "title": "Psalm 38",
-      "titleKo": "시편 38편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00801",
@@ -7090,9 +7090,9 @@
     },
     {
       "key": "ch39",
-      "n": "제39편",
+      "n": "시편 39편",
       "title": "Psalm 39",
-      "titleKo": "시편 39편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00820",
@@ -7231,9 +7231,9 @@
     },
     {
       "key": "ch40",
-      "n": "제40편",
+      "n": "시편 40편",
       "title": "Psalm 40",
-      "titleKo": "시편 40편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00836",
@@ -7473,9 +7473,9 @@
     },
     {
       "key": "ch41",
-      "n": "제41편",
+      "n": "시편 41편",
       "title": "Psalm 41",
-      "titleKo": "시편 41편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00865",
@@ -7664,9 +7664,9 @@
     },
     {
       "key": "ch42",
-      "n": "제42편",
+      "n": "시편 42편",
       "title": "Psalm 42",
-      "titleKo": "시편 42편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00887",
@@ -7821,9 +7821,9 @@
     },
     {
       "key": "ch43",
-      "n": "제43편",
+      "n": "시편 43편",
       "title": "Psalm 43",
-      "titleKo": "시편 43편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00905",
@@ -7917,9 +7917,9 @@
     },
     {
       "key": "ch44",
-      "n": "제44편",
+      "n": "시편 44편",
       "title": "Psalm 44",
-      "titleKo": "시편 44편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00916",
@@ -8132,9 +8132,9 @@
     },
     {
       "key": "ch45",
-      "n": "제45편",
+      "n": "시편 45편",
       "title": "Psalm 45",
-      "titleKo": "시편 45편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00940",
@@ -8420,9 +8420,9 @@
     },
     {
       "key": "ch46",
-      "n": "제46편",
+      "n": "시편 46편",
       "title": "Psalm 46",
-      "titleKo": "시편 46편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00975",
@@ -8577,9 +8577,9 @@
     },
     {
       "key": "ch47",
-      "n": "제47편",
+      "n": "시편 47편",
       "title": "Psalm 47",
-      "titleKo": "시편 47편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p00993",
@@ -8700,9 +8700,9 @@
     },
     {
       "key": "ch48",
-      "n": "제48편",
+      "n": "시편 48편",
       "title": "Psalm 48",
-      "titleKo": "시편 48편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01007",
@@ -8857,9 +8857,9 @@
     },
     {
       "key": "ch49",
-      "n": "제49편",
+      "n": "시편 49편",
       "title": "Psalm 49",
-      "titleKo": "시편 49편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01025",
@@ -9152,9 +9152,9 @@
     },
     {
       "key": "ch50",
-      "n": "제50편",
+      "n": "시편 50편",
       "title": "Psalm 50",
-      "titleKo": "시편 50편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01061",
@@ -9295,9 +9295,9 @@
     },
     {
       "key": "ch51",
-      "n": "제51편",
+      "n": "시편 51편",
       "title": "Psalm 51",
-      "titleKo": "시편 51편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01077",
@@ -9543,9 +9543,9 @@
     },
     {
       "key": "ch52",
-      "n": "제52편",
+      "n": "시편 52편",
       "title": "Psalm 52",
-      "titleKo": "시편 52편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01106",
@@ -9703,9 +9703,9 @@
     },
     {
       "key": "ch53",
-      "n": "제53편",
+      "n": "시편 53편",
       "title": "Psalm 53",
-      "titleKo": "시편 53편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01125",
@@ -9739,9 +9739,9 @@
     },
     {
       "key": "ch54",
-      "n": "제54편",
+      "n": "시편 54편",
       "title": "Psalm 54",
-      "titleKo": "시편 54편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01128",
@@ -9855,9 +9855,9 @@
     },
     {
       "key": "ch55",
-      "n": "제55편",
+      "n": "시편 55편",
       "title": "Psalm 55",
-      "titleKo": "시편 55편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01141",
@@ -10144,9 +10144,9 @@
     },
     {
       "key": "ch56",
-      "n": "제56편",
+      "n": "시편 56편",
       "title": "Psalm 56",
-      "titleKo": "시편 56편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01175",
@@ -10294,9 +10294,9 @@
     },
     {
       "key": "ch57",
-      "n": "제57편",
+      "n": "시편 57편",
       "title": "Psalm 57",
-      "titleKo": "시편 57편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01192",
@@ -10428,9 +10428,9 @@
     },
     {
       "key": "ch58",
-      "n": "제58편",
+      "n": "시편 58편",
       "title": "Psalm 58",
-      "titleKo": "시편 58편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01207",
@@ -10569,9 +10569,9 @@
     },
     {
       "key": "ch59",
-      "n": "제59편",
+      "n": "시편 59편",
       "title": "Psalm 59",
-      "titleKo": "시편 59편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01223",
@@ -10762,9 +10762,9 @@
     },
     {
       "key": "ch60",
-      "n": "제60편",
+      "n": "시편 60편",
       "title": "Psalm 60",
-      "titleKo": "시편 60편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01245",
@@ -10961,9 +10961,9 @@
     },
     {
       "key": "ch61",
-      "n": "제61편",
+      "n": "시편 61편",
       "title": "Psalm 61",
-      "titleKo": "시편 61편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01269",
@@ -11079,9 +11079,9 @@
     },
     {
       "key": "ch62",
-      "n": "제62편",
+      "n": "시편 62편",
       "title": "Psalm 62",
-      "titleKo": "시편 62편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01282",
@@ -11233,9 +11233,9 @@
     },
     {
       "key": "ch63",
-      "n": "제63편",
+      "n": "시편 63편",
       "title": "Psalm 63",
-      "titleKo": "시편 63편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01299",
@@ -11374,9 +11374,9 @@
     },
     {
       "key": "ch64",
-      "n": "제64편",
+      "n": "시편 64편",
       "title": "Psalm 64",
-      "titleKo": "시편 64편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01315",
@@ -11494,9 +11494,9 @@
     },
     {
       "key": "ch65",
-      "n": "제65편",
+      "n": "시편 65편",
       "title": "Psalm 65",
-      "titleKo": "시편 65편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01328",
@@ -11637,9 +11637,9 @@
     },
     {
       "key": "ch66",
-      "n": "제66편",
+      "n": "시편 66편",
       "title": "Psalm 66",
-      "titleKo": "시편 66편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01344",
@@ -11846,9 +11846,9 @@
     },
     {
       "key": "ch67",
-      "n": "제67편",
+      "n": "시편 67편",
       "title": "Psalm 67",
-      "titleKo": "시편 67편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01368",
@@ -11907,9 +11907,9 @@
     },
     {
       "key": "ch68",
-      "n": "제68편",
+      "n": "시편 68편",
       "title": "Psalm 68",
-      "titleKo": "시편 68편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01374",
@@ -12320,9 +12320,9 @@
     },
     {
       "key": "ch69",
-      "n": "제69편",
+      "n": "시편 69편",
       "title": "Psalm 69",
-      "titleKo": "시편 69편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01424",
@@ -12608,9 +12608,9 @@
     },
     {
       "key": "ch70",
-      "n": "제70편",
+      "n": "시편 70편",
       "title": "Psalm 70",
-      "titleKo": "시편 70편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01457",
@@ -12626,9 +12626,9 @@
     },
     {
       "key": "ch71",
-      "n": "제71편",
+      "n": "시편 71편",
       "title": "Psalm 71",
-      "titleKo": "시편 71편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01458",
@@ -12830,9 +12830,9 @@
     },
     {
       "key": "ch72",
-      "n": "제72편",
+      "n": "시편 72편",
       "title": "Psalm 72",
-      "titleKo": "시편 72편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01481",
@@ -13098,9 +13098,9 @@
     },
     {
       "key": "ch73",
-      "n": "제73편",
+      "n": "시편 73편",
       "title": "Psalm 73",
-      "titleKo": "시편 73편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01514",
@@ -13341,9 +13341,9 @@
     },
     {
       "key": "ch74",
-      "n": "제74편",
+      "n": "시편 74편",
       "title": "Psalm 74",
-      "titleKo": "시편 74편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01542",
@@ -13674,9 +13674,9 @@
     },
     {
       "key": "ch75",
-      "n": "제75편",
+      "n": "시편 75편",
       "title": "Psalm 75",
-      "titleKo": "시편 75편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01582",
@@ -13785,9 +13785,9 @@
     },
     {
       "key": "ch76",
-      "n": "제76편",
+      "n": "시편 76편",
       "title": "Psalm 76",
-      "titleKo": "시편 76편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01594",
@@ -13921,9 +13921,9 @@
     },
     {
       "key": "ch77",
-      "n": "제77편",
+      "n": "시편 77편",
       "title": "Psalm 77",
-      "titleKo": "시편 77편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01609",
@@ -14064,9 +14064,9 @@
     },
     {
       "key": "ch78",
-      "n": "제78편",
+      "n": "시편 78편",
       "title": "Psalm 78",
-      "titleKo": "시편 78편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01625",
@@ -14647,9 +14647,9 @@
     },
     {
       "key": "ch79",
-      "n": "제79편",
+      "n": "시편 79편",
       "title": "Psalm 79",
-      "titleKo": "시편 79편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01693",
@@ -14820,9 +14820,9 @@
     },
     {
       "key": "ch80",
-      "n": "제80편",
+      "n": "시편 80편",
       "title": "Psalm 80",
-      "titleKo": "시편 80편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01713",
@@ -15050,9 +15050,9 @@
     },
     {
       "key": "ch81",
-      "n": "제81편",
+      "n": "시편 81편",
       "title": "Psalm 81",
-      "titleKo": "시편 81편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01740",
@@ -15198,9 +15198,9 @@
     },
     {
       "key": "ch82",
-      "n": "제82편",
+      "n": "시편 82편",
       "title": "Psalm 82",
-      "titleKo": "시편 82편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01757",
@@ -15309,9 +15309,9 @@
     },
     {
       "key": "ch83",
-      "n": "제83편",
+      "n": "시편 83편",
       "title": "Psalm 83",
-      "titleKo": "시편 83편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01769",
@@ -15468,9 +15468,9 @@
     },
     {
       "key": "ch84",
-      "n": "제84편",
+      "n": "시편 84편",
       "title": "Psalm 84",
-      "titleKo": "시편 84편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01787",
@@ -15662,9 +15662,9 @@
     },
     {
       "key": "ch85",
-      "n": "제85편",
+      "n": "시편 85편",
       "title": "Psalm 85",
-      "titleKo": "시편 85편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01810",
@@ -15777,9 +15777,9 @@
     },
     {
       "key": "ch86",
-      "n": "제86편",
+      "n": "시편 86편",
       "title": "Psalm 86",
-      "titleKo": "시편 86편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01822",
@@ -15920,9 +15920,9 @@
     },
     {
       "key": "ch87",
-      "n": "제87편",
+      "n": "시편 87편",
       "title": "Psalm 87",
-      "titleKo": "시편 87편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01838",
@@ -16057,9 +16057,9 @@
     },
     {
       "key": "ch88",
-      "n": "제88편",
+      "n": "시편 88편",
       "title": "Psalm 88",
-      "titleKo": "시편 88편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01854",
@@ -16238,9 +16238,9 @@
     },
     {
       "key": "ch89",
-      "n": "제89편",
+      "n": "시편 89편",
       "title": "Psalm 89",
-      "titleKo": "시편 89편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01874",
@@ -16634,9 +16634,9 @@
     },
     {
       "key": "ch90",
-      "n": "제90편",
+      "n": "시편 90편",
       "title": "Psalm 90",
-      "titleKo": "시편 90편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01921",
@@ -16836,9 +16836,9 @@
     },
     {
       "key": "ch91",
-      "n": "제91편",
+      "n": "시편 91편",
       "title": "Psalm 91",
-      "titleKo": "시편 91편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01944",
@@ -16963,9 +16963,9 @@
     },
     {
       "key": "ch92",
-      "n": "제92편",
+      "n": "시편 92편",
       "title": "Psalm 92",
-      "titleKo": "시편 92편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01958",
@@ -17131,9 +17131,9 @@
     },
     {
       "key": "ch93",
-      "n": "제93편",
+      "n": "시편 93편",
       "title": "Psalm 93",
-      "titleKo": "시편 93편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01977",
@@ -17176,9 +17176,9 @@
     },
     {
       "key": "ch94",
-      "n": "제94편",
+      "n": "시편 94편",
       "title": "Psalm 94",
-      "titleKo": "시편 94편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p01981",
@@ -17371,9 +17371,9 @@
     },
     {
       "key": "ch95",
-      "n": "제95편",
+      "n": "시편 95편",
       "title": "Psalm 95",
-      "titleKo": "시편 95편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02003",
@@ -17475,9 +17475,9 @@
     },
     {
       "key": "ch96",
-      "n": "제96편",
+      "n": "시편 96편",
       "title": "Psalm 96",
-      "titleKo": "시편 96편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02014",
@@ -17595,9 +17595,9 @@
     },
     {
       "key": "ch97",
-      "n": "제97편",
+      "n": "시편 97편",
       "title": "Psalm 97",
-      "titleKo": "시편 97편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02027",
@@ -17699,9 +17699,9 @@
     },
     {
       "key": "ch98",
-      "n": "제98편",
+      "n": "시편 98편",
       "title": "Psalm 98",
-      "titleKo": "시편 98편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02038",
@@ -17774,9 +17774,9 @@
     },
     {
       "key": "ch99",
-      "n": "제99편",
+      "n": "시편 99편",
       "title": "Psalm 99",
-      "titleKo": "시편 99편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02046",
@@ -17888,9 +17888,9 @@
     },
     {
       "key": "ch100",
-      "n": "제100편",
+      "n": "시편 100편",
       "title": "Psalm 100",
-      "titleKo": "시편 100편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02059",
@@ -17949,9 +17949,9 @@
     },
     {
       "key": "ch101",
-      "n": "제101편",
+      "n": "시편 101편",
       "title": "Psalm 101",
-      "titleKo": "시편 101편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02065",
@@ -18058,9 +18058,9 @@
     },
     {
       "key": "ch102",
-      "n": "제102편",
+      "n": "시편 102편",
       "title": "Psalm 102",
-      "titleKo": "시편 102편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02077",
@@ -18269,9 +18269,9 @@
     },
     {
       "key": "ch103",
-      "n": "제103편",
+      "n": "시편 103편",
       "title": "Psalm 103",
-      "titleKo": "시편 103편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02101",
@@ -18549,9 +18549,9 @@
     },
     {
       "key": "ch104",
-      "n": "제104편",
+      "n": "시편 104편",
       "title": "Psalm 104",
-      "titleKo": "시편 104편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02134",
@@ -18758,9 +18758,9 @@
     },
     {
       "key": "ch105",
-      "n": "제105편",
+      "n": "시편 105편",
       "title": "Psalm 105",
-      "titleKo": "시편 105편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02158",
@@ -19232,9 +19232,9 @@
     },
     {
       "key": "ch106",
-      "n": "제106편",
+      "n": "시편 106편",
       "title": "Psalm 106",
-      "titleKo": "시편 106편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02215",
@@ -19727,9 +19727,9 @@
     },
     {
       "key": "ch107",
-      "n": "제107편",
+      "n": "시편 107편",
       "title": "Psalm 107",
-      "titleKo": "시편 107편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02275",
@@ -19979,9 +19979,9 @@
     },
     {
       "key": "ch108",
-      "n": "제108편",
+      "n": "시편 108편",
       "title": "Psalm 108",
-      "titleKo": "시편 108편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02304",
@@ -19997,9 +19997,9 @@
     },
     {
       "key": "ch109",
-      "n": "제109편",
+      "n": "시편 109편",
       "title": "Psalm 109",
-      "titleKo": "시편 109편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02305",
@@ -20233,9 +20233,9 @@
     },
     {
       "key": "ch110",
-      "n": "제110편",
+      "n": "시편 110편",
       "title": "Psalm 110",
-      "titleKo": "시편 110편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02332",
@@ -20426,9 +20426,9 @@
     },
     {
       "key": "ch111",
-      "n": "제111편",
+      "n": "시편 111편",
       "title": "Psalm 111",
-      "titleKo": "시편 111편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02356",
@@ -20526,9 +20526,9 @@
     },
     {
       "key": "ch112",
-      "n": "제112편",
+      "n": "시편 112편",
       "title": "Psalm 112",
-      "titleKo": "시편 112편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02367",
@@ -20621,9 +20621,9 @@
     },
     {
       "key": "ch113",
-      "n": "제113편",
+      "n": "시편 113편",
       "title": "Psalm 113",
-      "titleKo": "시편 113편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02377",
@@ -20705,9 +20705,9 @@
     },
     {
       "key": "ch114",
-      "n": "제114편",
+      "n": "시편 114편",
       "title": "Psalm 114",
-      "titleKo": "시편 114편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02386",
@@ -20759,9 +20759,9 @@
     },
     {
       "key": "ch115",
-      "n": "제115편",
+      "n": "시편 115편",
       "title": "Psalm 115",
-      "titleKo": "시편 115편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02391",
@@ -20858,9 +20858,9 @@
     },
     {
       "key": "ch116",
-      "n": "제116편",
+      "n": "시편 116편",
       "title": "Psalm 116",
-      "titleKo": "시편 116편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02401",
@@ -20989,9 +20989,9 @@
     },
     {
       "key": "ch117",
-      "n": "제117편",
+      "n": "시편 117편",
       "title": "Psalm 117",
-      "titleKo": "시편 117편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02415",
@@ -21016,9 +21016,9 @@
     },
     {
       "key": "ch118",
-      "n": "제118편",
+      "n": "시편 118편",
       "title": "Psalm 118",
-      "titleKo": "시편 118편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02417",
@@ -21206,9 +21206,9 @@
     },
     {
       "key": "ch119",
-      "n": "제119편",
+      "n": "시편 119편",
       "title": "Psalm 119",
-      "titleKo": "시편 119편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02438",
@@ -22697,9 +22697,9 @@
     },
     {
       "key": "ch120",
-      "n": "제120편",
+      "n": "시편 120편",
       "title": "Psalm 120",
-      "titleKo": "시편 120편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02618",
@@ -22765,9 +22765,9 @@
     },
     {
       "key": "ch121",
-      "n": "제121편",
+      "n": "시편 121편",
       "title": "Psalm 121",
-      "titleKo": "시편 121편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02625",
@@ -22858,9 +22858,9 @@
     },
     {
       "key": "ch122",
-      "n": "제122편",
+      "n": "시편 122편",
       "title": "Psalm 122",
-      "titleKo": "시편 122편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02635",
@@ -22955,9 +22955,9 @@
     },
     {
       "key": "ch123",
-      "n": "제123편",
+      "n": "시편 123편",
       "title": "Psalm 123",
-      "titleKo": "시편 123편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02645",
@@ -23016,9 +23016,9 @@
     },
     {
       "key": "ch124",
-      "n": "제124편",
+      "n": "시편 124편",
       "title": "Psalm 124",
-      "titleKo": "시편 124편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02651",
@@ -23118,9 +23118,9 @@
     },
     {
       "key": "ch125",
-      "n": "제125편",
+      "n": "시편 125편",
       "title": "Psalm 125",
-      "titleKo": "시편 125편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02662",
@@ -23200,9 +23200,9 @@
     },
     {
       "key": "ch126",
-      "n": "제126편",
+      "n": "시편 126편",
       "title": "Psalm 126",
-      "titleKo": "시편 126편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02671",
@@ -23275,9 +23275,9 @@
     },
     {
       "key": "ch127",
-      "n": "제127편",
+      "n": "시편 127편",
       "title": "Psalm 127",
-      "titleKo": "시편 127편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02679",
@@ -23329,9 +23329,9 @@
     },
     {
       "key": "ch128",
-      "n": "제128편",
+      "n": "시편 128편",
       "title": "Psalm 128",
-      "titleKo": "시편 128편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02684",
@@ -23399,9 +23399,9 @@
     },
     {
       "key": "ch129",
-      "n": "제129편",
+      "n": "시편 129편",
       "title": "Psalm 129",
-      "titleKo": "시편 129편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02691",
@@ -23462,9 +23462,9 @@
     },
     {
       "key": "ch130",
-      "n": "제130편",
+      "n": "시편 130편",
       "title": "Psalm 130",
-      "titleKo": "시편 130편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02697",
@@ -23546,9 +23546,9 @@
     },
     {
       "key": "ch131",
-      "n": "제131편",
+      "n": "시편 131편",
       "title": "Psalm 131",
-      "titleKo": "시편 131편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02706",
@@ -23596,9 +23596,9 @@
     },
     {
       "key": "ch132",
-      "n": "제132편",
+      "n": "시편 132편",
       "title": "Psalm 132",
-      "titleKo": "시편 132편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02711",
@@ -23730,9 +23730,9 @@
     },
     {
       "key": "ch133",
-      "n": "제133편",
+      "n": "시편 133편",
       "title": "Psalm 133",
-      "titleKo": "시편 133편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02726",
@@ -23773,9 +23773,9 @@
     },
     {
       "key": "ch134",
-      "n": "제134편",
+      "n": "시편 134편",
       "title": "Psalm 134",
-      "titleKo": "시편 134편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02730",
@@ -23830,9 +23830,9 @@
     },
     {
       "key": "ch135",
-      "n": "제135편",
+      "n": "시편 135편",
       "title": "Psalm 135",
-      "titleKo": "시편 135편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02736",
@@ -23961,9 +23961,9 @@
     },
     {
       "key": "ch136",
-      "n": "제136편",
+      "n": "시편 136편",
       "title": "Psalm 136",
-      "titleKo": "시편 136편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02750",
@@ -24081,9 +24081,9 @@
     },
     {
       "key": "ch137",
-      "n": "제137편",
+      "n": "시편 137편",
       "title": "Psalm 137",
-      "titleKo": "시편 137편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02763",
@@ -24167,9 +24167,9 @@
     },
     {
       "key": "ch138",
-      "n": "제138편",
+      "n": "시편 138편",
       "title": "Psalm 138",
-      "titleKo": "시편 138편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02772",
@@ -24260,9 +24260,9 @@
     },
     {
       "key": "ch139",
-      "n": "제139편",
+      "n": "시편 139편",
       "title": "Psalm 139",
-      "titleKo": "시편 139편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02782",
@@ -24278,9 +24278,9 @@
     },
     {
       "key": "ch140",
-      "n": "제140편",
+      "n": "시편 140편",
       "title": "Psalm 140",
-      "titleKo": "시편 140편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02783",
@@ -24425,9 +24425,9 @@
     },
     {
       "key": "ch141",
-      "n": "제141편",
+      "n": "시편 141편",
       "title": "Psalm 141",
-      "titleKo": "시편 141편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02799",
@@ -24443,9 +24443,9 @@
     },
     {
       "key": "ch142",
-      "n": "제142편",
+      "n": "시편 142편",
       "title": "Psalm 142",
-      "titleKo": "시편 142편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02800",
@@ -24552,9 +24552,9 @@
     },
     {
       "key": "ch143",
-      "n": "제143편",
+      "n": "시편 143편",
       "title": "Psalm 143",
-      "titleKo": "시편 143편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02812",
@@ -24702,9 +24702,9 @@
     },
     {
       "key": "ch144",
-      "n": "제144편",
+      "n": "시편 144편",
       "title": "Psalm 144",
-      "titleKo": "시편 144편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02829",
@@ -24720,9 +24720,9 @@
     },
     {
       "key": "ch145",
-      "n": "제145편",
+      "n": "시편 145편",
       "title": "Psalm 145",
-      "titleKo": "시편 145편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02830",
@@ -24931,9 +24931,9 @@
     },
     {
       "key": "ch146",
-      "n": "제146편",
+      "n": "시편 146편",
       "title": "Psalm 146",
-      "titleKo": "시편 146편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02854",
@@ -24949,9 +24949,9 @@
     },
     {
       "key": "ch147",
-      "n": "제147편",
+      "n": "시편 147편",
       "title": "Psalm 147",
-      "titleKo": "시편 147편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02855",
@@ -25103,9 +25103,9 @@
     },
     {
       "key": "ch148",
-      "n": "제148편",
+      "n": "시편 148편",
       "title": "Psalm 148",
-      "titleKo": "시편 148편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02872",
@@ -25283,9 +25283,9 @@
     },
     {
       "key": "ch149",
-      "n": "제149편",
+      "n": "시편 149편",
       "title": "Psalm 149",
-      "titleKo": "시편 149편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02893",
@@ -25408,9 +25408,9 @@
     },
     {
       "key": "ch150",
-      "n": "제150편",
+      "n": "시편 150편",
       "title": "Psalm 150",
-      "titleKo": "시편 150편",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-psalms-p02907",

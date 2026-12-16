@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-jude-p00001",
@@ -31,9 +31,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "유다서 1장",
       "title": "Jude 1",
-      "titleKo": "유다서 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-jude-p00003",

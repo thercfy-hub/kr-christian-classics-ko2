@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-james-p00001",
@@ -45,9 +45,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "야고보서 1장",
       "title": "James 1",
-      "titleKo": "야고보서 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-james-p00005",
@@ -1137,9 +1137,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "야고보서 2장",
       "title": "James 2",
-      "titleKo": "야고보서 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-james-p00152",
@@ -1758,9 +1758,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "야고보서 3장",
       "title": "James 3",
-      "titleKo": "야고보서 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-james-p00232",
@@ -2195,9 +2195,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "야고보서 4장",
       "title": "James 4",
-      "titleKo": "야고보서 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-james-p00288",
@@ -2616,9 +2616,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "야고보서 5장",
       "title": "James 5",
-      "titleKo": "야고보서 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-james-p00342",

@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p00001",
@@ -38,9 +38,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "열왕기상 1장",
       "title": "1 Kings 1",
-      "titleKo": "열왕기상 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p00004",
@@ -2169,9 +2169,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "열왕기상 2장",
       "title": "1 Kings 2",
-      "titleKo": "열왕기상 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p00292",
@@ -3334,9 +3334,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "열왕기상 3장",
       "title": "1 Kings 3",
-      "titleKo": "열왕기상 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p00444",
@@ -4463,9 +4463,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "열왕기상 4장",
       "title": "1 Kings 4",
-      "titleKo": "열왕기상 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p00596",
@@ -5352,9 +5352,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "열왕기상 5장",
       "title": "1 Kings 5",
-      "titleKo": "열왕기상 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p00712",
@@ -6104,9 +6104,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
+      "n": "열왕기상 6장",
       "title": "1 Kings 6",
-      "titleKo": "열왕기상 6장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p00813",
@@ -7561,9 +7561,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7장",
+      "n": "열왕기상 7장",
       "title": "1 Kings 7",
-      "titleKo": "열왕기상 7장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p01009",
@@ -9471,9 +9471,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8장",
+      "n": "열왕기상 8장",
       "title": "1 Kings 8",
-      "titleKo": "열왕기상 8장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p01266",
@@ -11992,9 +11992,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9장",
+      "n": "열왕기상 9장",
       "title": "1 Kings 9",
-      "titleKo": "열왕기상 9장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p01606",
@@ -12715,9 +12715,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10장",
+      "n": "열왕기상 10장",
       "title": "1 Kings 10",
-      "titleKo": "열왕기상 10장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p01700",
@@ -13895,9 +13895,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11장",
+      "n": "열왕기상 11장",
       "title": "1 Kings 11",
-      "titleKo": "열왕기상 11장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p01859",
@@ -15516,9 +15516,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12장",
+      "n": "열왕기상 12장",
       "title": "1 Kings 12",
-      "titleKo": "열왕기상 12장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p02077",
@@ -16809,9 +16809,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13장",
+      "n": "열왕기상 13장",
       "title": "1 Kings 13",
-      "titleKo": "열왕기상 13장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p02251",
@@ -18041,9 +18041,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14장",
+      "n": "열왕기상 14장",
       "title": "1 Kings 14",
-      "titleKo": "열왕기상 14장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p02416",
@@ -19225,9 +19225,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15장",
+      "n": "열왕기상 15장",
       "title": "1 Kings 15",
-      "titleKo": "열왕기상 15장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p02575",
@@ -20359,9 +20359,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16장",
+      "n": "열왕기상 16장",
       "title": "1 Kings 16",
-      "titleKo": "열왕기상 16장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p02726",
@@ -21458,9 +21458,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17장",
+      "n": "열왕기상 17장",
       "title": "1 Kings 17",
-      "titleKo": "열왕기상 17장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p02872",
@@ -22369,9 +22369,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18장",
+      "n": "열왕기상 18장",
       "title": "1 Kings 18",
-      "titleKo": "열왕기상 18장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p02994",
@@ -23450,9 +23450,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19장",
+      "n": "열왕기상 19장",
       "title": "1 Kings 19",
-      "titleKo": "열왕기상 19장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p03134",
@@ -24369,9 +24369,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20장",
+      "n": "열왕기상 20장",
       "title": "1 Kings 20",
-      "titleKo": "열왕기상 20장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p03258",
@@ -26158,9 +26158,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21장",
+      "n": "열왕기상 21장",
       "title": "1 Kings 21",
-      "titleKo": "열왕기상 21장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p03500",
@@ -27275,9 +27275,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22장",
+      "n": "열왕기상 22장",
       "title": "1 Kings 22",
-      "titleKo": "열왕기상 22장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-1-kings-p03650",

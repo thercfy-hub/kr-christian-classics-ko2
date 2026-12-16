@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00001",
@@ -31,9 +31,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "에스겔 1장",
       "title": "Ezekiel 1",
-      "titleKo": "에스겔 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00003",
@@ -1496,9 +1496,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "에스겔 2장",
       "title": "Ezekiel 2",
-      "titleKo": "에스겔 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00203",
@@ -1749,9 +1749,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "에스겔 3장",
       "title": "Ezekiel 3",
-      "titleKo": "에스겔 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00235",
@@ -2393,9 +2393,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "에스겔 4장",
       "title": "Ezekiel 4",
-      "titleKo": "에스겔 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00318",
@@ -2807,9 +2807,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "에스겔 5장",
       "title": "Ezekiel 5",
-      "titleKo": "에스겔 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00371",
@@ -3221,9 +3221,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
+      "n": "에스겔 6장",
       "title": "Ezekiel 6",
-      "titleKo": "에스겔 6장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00424",
@@ -3881,9 +3881,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7장",
+      "n": "에스겔 7장",
       "title": "Ezekiel 7",
-      "titleKo": "에스겔 7장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00513",
@@ -4525,9 +4525,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8장",
+      "n": "에스겔 8장",
       "title": "Ezekiel 8",
-      "titleKo": "에스겔 8장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00596",
@@ -5508,9 +5508,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9장",
+      "n": "에스겔 9장",
       "title": "Ezekiel 9",
-      "titleKo": "에스겔 9장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00730",
@@ -6043,9 +6043,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10장",
+      "n": "에스겔 10장",
       "title": "Ezekiel 10",
-      "titleKo": "에스겔 10장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00802",
@@ -6572,9 +6572,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11장",
+      "n": "에스겔 11장",
       "title": "Ezekiel 11",
-      "titleKo": "에스겔 11장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00870",
@@ -7177,9 +7177,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12장",
+      "n": "에스겔 12장",
       "title": "Ezekiel 12",
-      "titleKo": "에스겔 12장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p00948",
@@ -8327,9 +8327,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13장",
+      "n": "에스겔 13장",
       "title": "Ezekiel 13",
-      "titleKo": "에스겔 13장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p01103",
@@ -8879,9 +8879,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14장",
+      "n": "에스겔 14장",
       "title": "Ezekiel 14",
-      "titleKo": "에스겔 14장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p01174",
@@ -9473,9 +9473,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15장",
+      "n": "에스겔 15장",
       "title": "Ezekiel 15",
-      "titleKo": "에스겔 15장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p01251",
@@ -9813,9 +9813,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16장",
+      "n": "에스겔 16장",
       "title": "Ezekiel 16",
-      "titleKo": "에스겔 16장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p01296",
@@ -12972,9 +12972,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17장",
+      "n": "에스겔 17장",
       "title": "Ezekiel 17",
-      "titleKo": "에스겔 17장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p01728",
@@ -13603,9 +13603,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18장",
+      "n": "에스겔 18장",
       "title": "Ezekiel 18",
-      "titleKo": "에스겔 18장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p01810",
@@ -15069,9 +15069,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19장",
+      "n": "에스겔 19장",
       "title": "Ezekiel 19",
-      "titleKo": "에스겔 19장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02009",
@@ -15470,9 +15470,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20장",
+      "n": "에스겔 20장",
       "title": "Ezekiel 20",
-      "titleKo": "에스겔 20장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02061",
@@ -16732,9 +16732,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21장",
+      "n": "에스겔 21장",
       "title": "Ezekiel 21",
-      "titleKo": "에스겔 21장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02226",
@@ -17834,9 +17834,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22장",
+      "n": "에스겔 22장",
       "title": "Ezekiel 22",
-      "titleKo": "에스겔 22장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02373",
@@ -18661,9 +18661,9 @@
     },
     {
       "key": "ch23",
-      "n": "제23장",
+      "n": "에스겔 23장",
       "title": "Ezekiel 23",
-      "titleKo": "에스겔 23장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02481",
@@ -20896,9 +20896,9 @@
     },
     {
       "key": "ch24",
-      "n": "제24장",
+      "n": "에스겔 24장",
       "title": "Ezekiel 24",
-      "titleKo": "에스겔 24장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02785",
@@ -21575,9 +21575,9 @@
     },
     {
       "key": "ch25",
-      "n": "제25장",
+      "n": "에스겔 25장",
       "title": "Ezekiel 25",
-      "titleKo": "에스겔 25장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02873",
@@ -22038,9 +22038,9 @@
     },
     {
       "key": "ch26",
-      "n": "제26장",
+      "n": "에스겔 26장",
       "title": "Ezekiel 26",
-      "titleKo": "에스겔 26장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p02933",
@@ -22607,9 +22607,9 @@
     },
     {
       "key": "ch27",
-      "n": "제27장",
+      "n": "에스겔 27장",
       "title": "Ezekiel 27",
-      "titleKo": "에스겔 27장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03007",
@@ -23619,9 +23619,9 @@
     },
     {
       "key": "ch28",
-      "n": "제28장",
+      "n": "에스겔 28장",
       "title": "Ezekiel 28",
-      "titleKo": "에스겔 28장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03140",
@@ -24289,9 +24289,9 @@
     },
     {
       "key": "ch29",
-      "n": "제29장",
+      "n": "에스겔 29장",
       "title": "Ezekiel 29",
-      "titleKo": "에스겔 29장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03227",
@@ -24795,9 +24795,9 @@
     },
     {
       "key": "ch30",
-      "n": "제30장",
+      "n": "에스겔 30장",
       "title": "Ezekiel 30",
-      "titleKo": "에스겔 30장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03292",
@@ -25500,9 +25500,9 @@
     },
     {
       "key": "ch31",
-      "n": "제31장",
+      "n": "에스겔 31장",
       "title": "Ezekiel 31",
-      "titleKo": "에스겔 31장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03384",
@@ -25958,9 +25958,9 @@
     },
     {
       "key": "ch32",
-      "n": "제32장",
+      "n": "에스겔 32장",
       "title": "Ezekiel 32",
-      "titleKo": "에스겔 32장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03443",
@@ -26787,9 +26787,9 @@
     },
     {
       "key": "ch33",
-      "n": "제33장",
+      "n": "에스겔 33장",
       "title": "Ezekiel 33",
-      "titleKo": "에스겔 33장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03551",
@@ -27604,9 +27604,9 @@
     },
     {
       "key": "ch34",
-      "n": "제34장",
+      "n": "에스겔 34장",
       "title": "Ezekiel 34",
-      "titleKo": "에스겔 34장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03657",
@@ -28382,9 +28382,9 @@
     },
     {
       "key": "ch35",
-      "n": "제35장",
+      "n": "에스겔 35장",
       "title": "Ezekiel 35",
-      "titleKo": "에스겔 35장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03758",
@@ -28785,9 +28785,9 @@
     },
     {
       "key": "ch36",
-      "n": "제36장",
+      "n": "에스겔 36장",
       "title": "Ezekiel 36",
-      "titleKo": "에스겔 36장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03810",
@@ -29759,9 +29759,9 @@
     },
     {
       "key": "ch37",
-      "n": "제37장",
+      "n": "에스겔 37장",
       "title": "Ezekiel 37",
-      "titleKo": "에스겔 37장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p03937",
@@ -30993,9 +30993,9 @@
     },
     {
       "key": "ch38",
-      "n": "제38장",
+      "n": "에스겔 38장",
       "title": "Ezekiel 38",
-      "titleKo": "에스겔 38장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04104",
@@ -31622,9 +31622,9 @@
     },
     {
       "key": "ch39",
-      "n": "제39장",
+      "n": "에스겔 39장",
       "title": "Ezekiel 39",
-      "titleKo": "에스겔 39장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04186",
@@ -32375,9 +32375,9 @@
     },
     {
       "key": "ch40",
-      "n": "제40장",
+      "n": "에스겔 40장",
       "title": "Ezekiel 40",
-      "titleKo": "에스겔 40장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04284",
@@ -34533,9 +34533,9 @@
     },
     {
       "key": "ch41",
-      "n": "제41장",
+      "n": "에스겔 41장",
       "title": "Ezekiel 41",
-      "titleKo": "에스겔 41장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04577",
@@ -35231,9 +35231,9 @@
     },
     {
       "key": "ch42",
-      "n": "제42장",
+      "n": "에스겔 42장",
       "title": "Ezekiel 42",
-      "titleKo": "에스겔 42장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04668",
@@ -35777,9 +35777,9 @@
     },
     {
       "key": "ch43",
-      "n": "제43장",
+      "n": "에스겔 43장",
       "title": "Ezekiel 43",
-      "titleKo": "에스겔 43장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04739",
@@ -36477,9 +36477,9 @@
     },
     {
       "key": "ch44",
-      "n": "제44장",
+      "n": "에스겔 44장",
       "title": "Ezekiel 44",
-      "titleKo": "에스겔 44장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04830",
@@ -37290,9 +37290,9 @@
     },
     {
       "key": "ch45",
-      "n": "제45장",
+      "n": "에스겔 45장",
       "title": "Ezekiel 45",
-      "titleKo": "에스겔 45장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p04936",
@@ -38406,9 +38406,9 @@
     },
     {
       "key": "ch46",
-      "n": "제46장",
+      "n": "에스겔 46장",
       "title": "Ezekiel 46",
-      "titleKo": "에스겔 46장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p05087",
@@ -39044,9 +39044,9 @@
     },
     {
       "key": "ch47",
-      "n": "제47장",
+      "n": "에스겔 47장",
       "title": "Ezekiel 47",
-      "titleKo": "에스겔 47장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p05170",
@@ -39596,9 +39596,9 @@
     },
     {
       "key": "ch48",
-      "n": "제48장",
+      "n": "에스겔 48장",
       "title": "Ezekiel 48",
-      "titleKo": "에스겔 48장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-ezekiel-p05241",

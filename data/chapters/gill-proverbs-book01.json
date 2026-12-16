@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00001",
@@ -59,9 +59,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "잠언 1장",
       "title": "Proverbs 1",
-      "titleKo": "잠언 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00007",
@@ -1324,9 +1324,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "잠언 2장",
       "title": "Proverbs 2",
-      "titleKo": "잠언 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00177",
@@ -1937,9 +1937,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "잠언 3장",
       "title": "Proverbs 3",
-      "titleKo": "잠언 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00257",
@@ -2765,9 +2765,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
+      "n": "잠언 4장",
       "title": "Proverbs 4",
-      "titleKo": "잠언 4장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00364",
@@ -3766,9 +3766,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
+      "n": "잠언 5장",
       "title": "Proverbs 5",
-      "titleKo": "잠언 5장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00498",
@@ -4668,9 +4668,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
+      "n": "잠언 6장",
       "title": "Proverbs 6",
-      "titleKo": "잠언 6장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00619",
@@ -5986,9 +5986,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7장",
+      "n": "잠언 7장",
       "title": "Proverbs 7",
-      "titleKo": "잠언 7장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00796",
@@ -7092,9 +7092,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8장",
+      "n": "잠언 8장",
       "title": "Proverbs 8",
-      "titleKo": "잠언 8장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p00945",
@@ -8412,9 +8412,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9장",
+      "n": "잠언 9장",
       "title": "Proverbs 9",
-      "titleKo": "잠언 9장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p01122",
@@ -9094,9 +9094,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10장",
+      "n": "잠언 10장",
       "title": "Proverbs 10",
-      "titleKo": "잠언 10장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p01213",
@@ -10308,9 +10308,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11장",
+      "n": "잠언 11장",
       "title": "Proverbs 11",
-      "titleKo": "잠언 11장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p01376",
@@ -11625,9 +11625,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12장",
+      "n": "잠언 12장",
       "title": "Proverbs 12",
-      "titleKo": "잠언 12장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p01554",
@@ -12635,9 +12635,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13장",
+      "n": "잠언 13장",
       "title": "Proverbs 13",
-      "titleKo": "잠언 13장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p01689",
@@ -13583,9 +13583,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14장",
+      "n": "잠언 14장",
       "title": "Proverbs 14",
-      "titleKo": "잠언 14장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p01816",
@@ -14922,9 +14922,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15장",
+      "n": "잠언 15장",
       "title": "Proverbs 15",
-      "titleKo": "잠언 15장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p01996",
@@ -16138,9 +16138,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16장",
+      "n": "잠언 16장",
       "title": "Proverbs 16",
-      "titleKo": "잠언 16장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p02159",
@@ -17389,9 +17389,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17장",
+      "n": "잠언 17장",
       "title": "Proverbs 17",
-      "titleKo": "잠언 17장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p02327",
@@ -18301,9 +18301,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18장",
+      "n": "잠언 18장",
       "title": "Proverbs 18",
-      "titleKo": "잠언 18장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p02448",
@@ -19212,9 +19212,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19장",
+      "n": "잠언 19장",
       "title": "Proverbs 19",
-      "titleKo": "잠언 19장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p02570",
@@ -20364,9 +20364,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20장",
+      "n": "잠언 20장",
       "title": "Proverbs 20",
-      "titleKo": "잠언 20장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p02725",
@@ -21427,9 +21427,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21장",
+      "n": "잠언 21장",
       "title": "Proverbs 21",
-      "titleKo": "잠언 21장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p02867",
@@ -22604,9 +22604,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22장",
+      "n": "잠언 22장",
       "title": "Proverbs 22",
-      "titleKo": "잠언 22장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p03025",
@@ -23595,9 +23595,9 @@
     },
     {
       "key": "ch23",
-      "n": "제23장",
+      "n": "잠언 23장",
       "title": "Proverbs 23",
-      "titleKo": "잠언 23장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p03157",
@@ -25060,9 +25060,9 @@
     },
     {
       "key": "ch24",
-      "n": "제24장",
+      "n": "잠언 24장",
       "title": "Proverbs 24",
-      "titleKo": "잠언 24장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p03355",
@@ -25858,9 +25858,9 @@
     },
     {
       "key": "ch25",
-      "n": "제25장",
+      "n": "잠언 25장",
       "title": "Proverbs 25",
-      "titleKo": "잠언 25장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p03458",
@@ -26966,9 +26966,9 @@
     },
     {
       "key": "ch26",
-      "n": "제26장",
+      "n": "잠언 26장",
       "title": "Proverbs 26",
-      "titleKo": "잠언 26장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p03607",
@@ -28060,9 +28060,9 @@
     },
     {
       "key": "ch27",
-      "n": "제27장",
+      "n": "잠언 27장",
       "title": "Proverbs 27",
-      "titleKo": "잠언 27장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p03754",
@@ -29096,9 +29096,9 @@
     },
     {
       "key": "ch28",
-      "n": "제28장",
+      "n": "잠언 28장",
       "title": "Proverbs 28",
-      "titleKo": "잠언 28장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p03893",
@@ -30232,9 +30232,9 @@
     },
     {
       "key": "ch29",
-      "n": "제29장",
+      "n": "잠언 29장",
       "title": "Proverbs 29",
-      "titleKo": "잠언 29장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p04046",
@@ -31240,9 +31240,9 @@
     },
     {
       "key": "ch30",
-      "n": "제30장",
+      "n": "잠언 30장",
       "title": "Proverbs 30",
-      "titleKo": "잠언 30장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p04181",
@@ -32603,9 +32603,9 @@
     },
     {
       "key": "ch31",
-      "n": "제31장",
+      "n": "잠언 31장",
       "title": "Proverbs 31",
-      "titleKo": "잠언 31장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "gill-proverbs-p04365",

@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "Introduction",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-joel-p00001",
@@ -52,9 +52,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
+      "n": "요엘 1장",
       "title": "Joel 1",
-      "titleKo": "요엘 1장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-joel-p00006",
@@ -481,9 +481,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
+      "n": "요엘 2장",
       "title": "Joel 2",
-      "titleKo": "요엘 2장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-joel-p00060",
@@ -1051,9 +1051,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
+      "n": "요엘 3장",
       "title": "Joel 3",
-      "titleKo": "요엘 3장",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "jfb-joel-p00131",
